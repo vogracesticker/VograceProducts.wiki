@@ -1,5 +1,7 @@
 
-![](https://vograce.com/cdn/shop/products/custom-washi-tape-vograce-2_540x.jpg?v=1653038765)In the world of art and craft, every project is a canvas for personal expression. From scrapbooking to journaling, adding that unique touch can turn the ordinary into something extraordinary. That's where custom Washi tape comes into play, and Vograce is here to take your creativity to new heights.
+[![](https://vograce.com/cdn/shop/products/custom-washi-tape-vograce-2_540x.jpg?v=1653038765)](https://vograce.com/products/custom-washi-tape-printing?variant=43753011904741)
+
+In the world of art and craft, every project is a canvas for personal expression. From scrapbooking to journaling, adding that unique touch can turn the ordinary into something extraordinary. That's where custom Washi tape comes into play, and Vograce is here to take your creativity to new heights.
 
 Unveiling the Artistry of Custom Washi Tape
 
